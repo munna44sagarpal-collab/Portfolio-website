@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of YOUR NAME - YOUR ROLE">
+  <title>Portfolio | YOUR NAME</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="header">
+  <a href="#home" class="logo"><i class="fas fa-code"></i> YourName</a>
+  <div id="menu" class="fas fa-bars"></div>
+  <nav class="navbar">
+    <ul>
+      <li><a class="active" href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<!-- HOME -->
+<section class="home" id="home">
+  <div class="content">
+    <h2>Hi There, I'm <span>Your Name</span></h2>
+    <p>i am into <span class="typing"></span><span class="cursor">|</span></p>
+    <a href="#about" class="btn"><span>About Me</span> <i class="fas fa-user"></i></a>
+  </div>
+  <div class="image">
+    <img class="img" draggable="false" src="assets/images/hero.png" alt="hero">
+  </div>
+  <ul class="socials">
+    <li><a class="linkedin" target="_blank" rel="noopener" href="https://www.linkedin.com/in/your-id/"><i class="fab fa-linkedin-in"></i></a></li>
+    <li><a class="github" target="_blank" rel="noopener" href="https://github.com/your-id"><i class="fab fa-github"></i></a></li>
+    <li><a class="twitter" target="_blank" rel="noopener" href="https://twitter.com/your-id"><i class="fab fa-twitter"></i></a></li>
+    <li><a class="telegram" target="_blank" rel="noopener" href="https://t.me/your-id"><i class="fab fa-telegram-plane"></i></a></li>
+    <li><a class="instagram" target="_blank" rel="noopener" href="https://www.instagram.com/your-id"><i class="fab fa-instagram"></i></a></li>
+    <li><a class="devto" target="_blank" rel="noopener" href="https://dev.to/your-id"><i class="fab fa-dev"></i></a></li>
+  </ul>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <h2 class="heading"><i class="fas fa-user-alt"></i> About <span>Me</span></h2>
+  <div class="row">
+    <div class="image">
+      <img class="tilt" src="assets/images/profile.jpg" alt="profile">
+    </div>
+    <div class="content">
+      <h3>I'm Your Name</h3>
+      <span class="tag">Your Role</span>
+      <p>Write a short paragraph about yourself here: where you are based, what you studied, what you are passionate about and what you like to build.</p>
+      <div class="box-container">
+        <div class="box">
+          <p><span>email: </span>you@example.com</p>
+          <p><span>place: </span>City, Country - 000000</p>
+        </div>
+      </div>
+      <a href="https://drive.google.com/your-resume-link" target="_blank" rel="noopener" class="btn"><span>Resume</span> <i class="fas fa-chevron-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+  <h2 class="heading"><i class="fas fa-laptop-code"></i> Skills &amp; <span>Abilities</span></h2>
+  <div class="container">
+    <div class="row" id="skillsContainer"></div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="education" id="education">
+  <h2 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h2>
+  <p class="quote">Education is not the learning of facts, but the training of the mind to think.</p>
+  <div class="box-container">
+    <div class="box">
+      <div class="image"><img draggable="false" src="assets/images/educat/college.jpg" alt="college"></div>
+      <div class="content">
+        <h3>Your Degree Name</h3>
+        <p>Your College Name | University</p>
+        <h4>2020-2024 | Pursuing</h4>
+      </div>
+    </div>
+    <div class="box">
+      <div class="image"><img draggable="false" src="assets/images/educat/school.jpg" alt="school"></div>
+      <div class="content">
+        <h3>Higher Secondary / Diploma</h3>
+        <p>Your School Name | Board</p>
+        <h4>2018-2020 | Completed</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK / PROJECTS -->
+<section class="work" id="work">
+  <h2 class="heading"><i class="fas fa-laptop-code"></i> Projects <span>Made</span></h2>
+  <div class="box-container" id="projectsContainer"></div>
+  <div class="viewall"><a href="projects.html" class="btn"><span>View All</span> <i class="fas fa-arrow-right"></i></a></div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="experience" id="experience">
+  <h2 class="heading"><i class="fas fa-briefcase"></i> Experience</h2>
+  <div class="timeline" id="timelineContainer"></div>
+  <div class="viewall"><a href="experience.html" class="btn"><span>View All</span> <i class="fas fa-arrow-right"></i></a></div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2 class="heading"><i class="fas fa-headset"></i> Get in <span>Touch</span></h2>
+  <div class="container">
+    <div class="image"><img draggable="false" src="assets/images/contact1.png" alt="contact"></div>
+    <form id="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+      <div class="input-group">
+        <input type="text" name="name" placeholder="Name" required>
+        <i class="fas fa-user"></i>
+      </div>
+      <div class="input-group">
+        <input type="email" name="email" placeholder="Email" required>
+        <i class="fas fa-envelope"></i>
+      </div>
+      <div class="input-group">
+        <input type="text" name="phone" placeholder="Phone">
+        <i class="fas fa-phone"></i>
+      </div>
+      <div class="input-group">
+        <textarea name="message" placeholder="Message" required></textarea>
+        <i class="fas fa-comment-dots"></i>
+      </div>
+      <button type="submit" class="btn"><span>Submit</span> <i class="fas fa-paper-plane"></i></button>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="box-container">
+    <div class="box">
+      <h3>Your Name's Portfolio</h3>
+      <p>Thank you for visiting my personal portfolio website. Connect with me over socials.</p>
+      <p class="rising">Keep Rising 🚀. Connect with me over live chat!</p>
+    </div>
+    <div class="box">
+      <h3>quick links</h3>
+      <a href="#home"><i class="fas fa-chevron-circle-right"></i> home</a>
+      <a href="#about"><i class="fas fa-chevron-circle-right"></i> about</a>
+      <a href="#skills"><i class="fas fa-chevron-circle-right"></i> skills</a>
+      <a href="#education"><i class="fas fa-chevron-circle-right"></i> education</a>
+      <a href="#work"><i class="fas fa-chevron-circle-right"></i> work</a>
+      <a href="#experience"><i class="fas fa-chevron-circle-right"></i> experience</a>
+    </div>
+    <div class="box">
+      <h3>contact info</h3>
+      <p><i class="fas fa-phone"></i> +00 XXX-XXX-XXXX</p>
+      <p><i class="fas fa-envelope"></i> you@example.com</p>
+      <p><i class="fas fa-map-marked-alt"></i> City, Country - 000000</p>
+      <div class="share">
+        <a href="https://www.linkedin.com/in/your-id" class="fab fa-linkedin-in" target="_blank" rel="noopener"></a>
+        <a href="https://github.com/your-id" class="fab fa-github" target="_blank" rel="noopener"></a>
+        <a href="mailto:you@example.com" class="fas fa-envelope" target="_blank" rel="noopener"></a>
+        <a href="https://twitter.com/your-id" class="fab fa-twitter" target="_blank" rel="noopener"></a>
+        <a href="https://t.me/your-id" class="fab fa-telegram-plane" target="_blank" rel="noopener"></a>
+      </div>
+    </div>
+  </div>
+  <h1 class="credit">Designed with <i class="fa fa-heart pulse"></i> by <a href="https://www.linkedin.com/in/your-id" target="_blank" rel="noopener">your name</a></h1>
+</footer>
+
+<a href="#home" class="fas fa-angle-up" id="scroll-top" aria-label="Back to top"></a>
+
+<script>
+/* ====== EDIT YOUR CONTENT HERE ====== */
+const typingWords = ["Web Development", "Data Analysis", "Problem Solving"];
+
+const skills = [
+  { name: "HTML",       icon: "fab fa-html5" },
+  { name: "CSS",        icon: "fab fa-css3-alt" },
+  { name: "JavaScript", icon: "fab fa-js" },
+  { name: "Python",     icon: "fab fa-python" },
+  { name: "Git",        icon: "fab fa-git-alt" },
+  { name: "GitHub",     icon: "fab fa-github" },
+  { name: "Node.js",    icon: "fab fa-node-js" },
+  { name: "React",      icon: "fab fa-react" }
+];
+
+const projects = [
+  { name: "Project One",   desc: "Short description of project one.",   image: "assets/images/projects/p1.png", category: "web", links: { view: "#", code: "#" } },
+  { name: "Project Two",   desc: "Short description of project two.",   image: "assets/images/projects/p2.png", category: "web", links: { view: "#", code: "#" } },
+  { name: "Project Three", desc: "Short description of project three.", image: "assets/images/projects/p3.png", category: "web", links: { view: "#", code: "#" } }
+];
+
+const experience = [
+  { role: "Your Role",       company: "Company One", period: "Oct 2021 - present" },
+  { role: "Intern | Role",   company: "Company Two", period: "June 2021 - Dec 2021" },
+  { role: "Intern | Role",   company: "Company Three", period: "May 2021 - June 2021" }
+];
+/* ==================================== */
+
+// Skills
+document.getElementById("skillsContainer").innerHTML = skills.map(s =>
+  `<div class="bar"><div class="info"><i class="${s.icon}"></i><span>${s.name}</span></div></div>`).join("");
+
+// Projects
+document.getElementById("projectsContainer").innerHTML = projects.map(p => `
+  <div class="box tilt">
+    <img draggable="false" src="${p.image}" alt="${p.name}">
+    <div class="content">
+      <div class="tag"><h3>${p.name}</h3></div>
+      <div class="desc">
+        <p>${p.desc}</p>
+        <div class="btns">
+          <a href="${p.links.view}" class="btn" target="_blank" rel="noopener"><i class="fas fa-eye"></i> View</a>
+          <a href="${p.links.code}" class="btn" target="_blank" rel="noopener">Code <i class="fas fa-code"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>`).join("");
+
+// Experience timeline
+document.getElementById("timelineContainer").innerHTML = experience.map((e, i) => `
+  <div class="container ${i % 2 ? "right" : "left"}">
+    <div class="content">
+      <div class="tag"><h2>${e.company}</h2></div>
+      <div class="desc"><h3>${e.role}</h3><p>${e.period}</p></div>
+    </div>
+  </div>`).join("");
+
+// Typing effect
+(function () {
+  const el = document.querySelector(".typing");
+  let w = 0, c = 0, del = false;
+  (function tick() {
+    const word = typingWords[w];
+    el.textContent = word.slice(0, del ? --c : ++c);
+    let wait = del ? 50 : 110;
+    if (!del && c === word.length) { del = true; wait = 1400; }
+    else if (del && c === 0) { del = false; w = (w + 1) % typingWords.length; wait = 300; }
+    setTimeout(tick, wait);
+  })();
+})();
+
+// Mobile menu + scroll behaviour
+const menu = document.getElementById("menu"), nav = document.querySelector(".navbar");
+const toTop = document.getElementById("scroll-top");
+menu.onclick = () => { menu.classList.toggle("fa-times"); nav.classList.toggle("nav-toggle"); };
+const links = [...document.querySelectorAll(".navbar a")];
+window.addEventListener("scroll", () => {
+  menu.classList.remove("fa-times"); nav.classList.remove("nav-toggle");
+  document.body.classList.toggle("scrolled", window.scrollY > 30);
+  toTop.classList.toggle("active", window.scrollY > 500);
+  document.querySelectorAll("main section").forEach(sec => {
+    const top = window.scrollY + 200, off = sec.offsetTop, h = sec.offsetHeight;
+    if (top > off && top < off + h) links.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + sec.id));
+  });
+});
+</script>
+</body>
+</html>
